@@ -1,136 +1,125 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=gradient&customColorList=12,14,20" width="100%" alt="Gradient Divider" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,35:EC4899,70:06B6D4,100:F59E0B&height=240&section=header&text=KAUSHAL&fontSize=75&fontColor=FFFFFF&fontAlignY=36&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Innovate&descAlignY=60&descSize=20&animation=fadeIn" alt="Colorful Kaushal Banner"/>
 
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=FF66C4&center=true&vCenter=true&width=650&height=60&lines=Hey+there!+I'm+Kaushal;Creative+Developer+%26+Tech+Explorer;Building+with+Code+%26+AI;Dream.+Design.+Develop.;Always+Learning+Something+New!" alt="Animated Typing"/>
 
-# KAUSHAL
-
-### `developer` · `builder` · `curious mind`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=1200&color=22D3EE&center=true&vCenter=true&width=550&height=55&lines=Hello%2C+World!+I'm+Kaushal.;Turning+ideas+into+code.;Exploring+AI+and+automation.;Learning.+Building.+Evolving." alt="Animated Introduction" />
-
-<br>
+<br/>
 
 <a href="https://github.com/kshxyz">
-<img src="https://img.shields.io/badge/GITHUB-kshxyz-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-kshxyz-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<img src="https://img.shields.io/github/followers/kshxyz?style=for-the-badge&color=0891B2&labelColor=0D1117&logo=github&logoColor=white" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/kshxyz?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=EC4899" alt="GitHub Followers"/>
 
-<br><br>
+<br/><br/>
 
-*Building things for the web and beyond.*
+**Developer** • **AI Explorer** • **Creative Thinker**
 
 </div>
 
 ---
 
-### `> whoami`
+## 🌈 A Little About Me
 
 ```javascript
 const kaushal = {
+  name: "Kaushal",
   username: "kshxyz",
   location: "India",
 
-  interests: [
-    "Software Engineering",
-    "Artificial Intelligence",
+  passions: [
     "Web Development",
+    "Artificial Intelligence",
+    "Creative Coding",
     "Automation",
-    "Cloud Technologies"
+    "Cloud Computing"
   ],
 
-  mindset: "Stay curious. Keep building.",
-  status: "Always learning"
+  currentlyExploring: "AI-powered experiences",
+  motto: "Stay curious. Create something amazing."
 };
 ```
 
-I like solving problems, exploring modern technologies, and turning creative ideas into working projects.
+I love experimenting with technology, exploring creative ideas, and transforming them into digital experiences.
 
-I'm particularly interested in how software, automation, and artificial intelligence can make everyday things simpler and smarter.
+My journey is all about learning, building, improving, and discovering what's possible through code.
 
 ---
 
-### `> tech --stack`
+## 🎨 My Creative Tech Toolbox
 
 <div align="center">
 
-**Languages & Frontend**
+### 💜 Frontend Magic
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend Stack"/>
 
-<br><br>
+### 💙 Backend & Databases
 
-**Backend & Databases**
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,supabase,mongodb&theme=dark" alt="Backend Stack"/>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,mongodb&theme=dark" alt="Backend Technologies"/>
+### 🧡 Cloud & Developer Tools
 
-<br><br>
-
-**Cloud & Development Tools**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vscode,linux&theme=dark" alt="Cloud and Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vscode,linux&theme=dark" alt="Cloud Tools"/>
 
 </div>
 
 ---
 
-### `> github --analytics`
+## ✨ GitHub Universe
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=kshxyz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=CBD5E1&rank_icon=github" alt="GitHub Stats"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=kshxyz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EC4899&icon_color=F59E0B&text_color=E2E8F0&rank_icon=github" alt="GitHub Stats"/>
 
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshxyz&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1" alt="Top Languages"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshxyz&layout=compact&hide_border=true&bg_color=0D1117&title_color=06B6D4&text_color=E2E8F0" alt="Top Languages"/>
 
-<br>
+<br/>
 
-<img src="https://streak-stats.demolab.com?user=kshxyz&hide_border=true&background=0D1117&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=kshxyz&hide_border=true&background=0D1117&ring=EC4899&fire=F59E0B&currStreakLabel=06B6D4&sideLabels=E2E8F0" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-### `> git log --graph`
+## 📈 My Coding Journey
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kshxyz&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&area_color=164E63&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kshxyz&bg_color=0D1117&color=EC4899&line=8B5CF6&point=F59E0B&area=true&area_color=06B6D4&hide_border=true" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-### `> current_focus`
+## 🚀 What Excites Me
 
-```text
-01  Building modern web experiences
-02  Exploring AI-assisted development
-03  Creating useful automations
-04  Experimenting with new ideas
-05  Learning something new every day
-```
+- 🎨 Building beautiful and interactive web experiences
+- 🤖 Exploring AI and intelligent automation
+- ☁️ Experimenting with cloud technologies
+- 🧩 Solving interesting technical challenges
+- 🌱 Learning and creating something new
 
 ---
 
 <div align="center">
 
-### Let's connect through code.
+### 💫 Let's Make Something Awesome!
 
 <a href="https://github.com/kshxyz">
-<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore My GitHub"/>
+<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
 </a>
 
-<br><br>
+<br/><br/>
 
-**Less noise. More code.**
+**Dream in colors. Build with code.**
 
-<sub>Crafted with curiosity and a passion for technology.</sub>
+<sub>Made with creativity, curiosity & a little bit of magic.</sub>
 
-<br><br>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0D1117,50:164E63,100:0891B2" width="100%" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:8B5CF6,70:EC4899,100:F59E0B&height=120&section=footer" alt="Colorful Footer"/>
 
 </div>
