@@ -1,104 +1,143 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09090f,50:243b83,100:7c3aed&text=KAUSHAL&fontColor=ffffff&fontSize=65&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Creative%20Thinker&descAlignY=60&animation=fadeIn" width="100%" alt="Kaushal Banner"/>
+<!-- PREMIUM ANIMATED HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Hey%2C+I'm+Kaushal!;I+Love+Building+Things;Exploring+AI+%26+Automation;Code.+Create.+Innovate." alt="Typing Animation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:1E3A8A,100:7C3AED&height=230&section=header&text=KAUSHAL&fontSize=75&fontColor=FFFFFF&fontAlignY=37&desc=Code%20%E2%80%A2%20Create%20%E2%80%A2%20Explore&descAlignY=60&descSize=19&animation=fadeIn" alt="Kaushal - Animated Header"/>
+
+<!-- ANIMATED TYPING -->
+
+<a href="https://github.com/kshxyz">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=650&height=60&lines=Hey+there%2C+I'm+Kaushal+%F0%9F%91%8B;I+love+building+things+with+code;Exploring+AI+%26+Automation;Always+learning.+Always+creating." alt="Animated typing introduction"/>
+</a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=kshxyz&label=Profile+Views&color=6366f1&style=flat-square" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=kshxyz&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<img src="https://img.shields.io/github/followers/kshxyz?style=for-the-badge&logo=github&label=FOLLOWERS&color=2563EB" alt="GitHub Followers"/>
 
 </div>
 
----
+<br/>
 
-### About Me
+<!-- ABOUT ME -->
 
-```typescript
+## 01. About Me
+
+```javascript
 const kaushal = {
+  username: "kshxyz",
   location: "India",
+
   interests: [
-    "Software Development",
+    "Full-Stack Development",
     "Artificial Intelligence",
+    "Cloud Computing",
     "Automation",
-    "Cloud Computing"
+    "Open Source"
   ],
-  currentlyExploring: "AI-powered applications",
-  philosophy: "Build. Learn. Improve."
+
+  philosophy: "Keep learning. Keep building.",
+
+  currentFocus: "Exploring what's possible with code"
 };
 ```
 
-I enjoy exploring new technologies, experimenting with ideas, and building useful digital experiences.
-
----
-
-### Tech Stack
-
-<div align="center">
-
-**Languages & Frontend**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nextjs,tailwind&theme=dark" alt="Languages and Frontend"/>
+> I enjoy turning ideas into digital experiences, experimenting with new technologies, and discovering smarter ways to build things.
 
 <br/>
 
-**Backend & Databases**
+<!-- TECH STACK -->
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,supabase,mongodb&theme=dark" alt="Backend and Databases"/>
-
-<br/>
-
-**Cloud & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vscode,vercel,linux&theme=dark" alt="Cloud and Developer Tools"/>
-
-</div>
-
----
-
-### GitHub Analytics
+## 02. Technologies & Tools
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kshxyz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats"/>
+### Frontend
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshxyz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend Technologies"/>
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mongodb,supabase&theme=dark" alt="Backend Technologies"/>
+
+### Cloud & Developer Tools
+
+<img src="https://skillicons.dev/icons?i=aws,docker,vercel,git,github,vscode,linux&theme=dark" alt="Cloud and Developer Tools"/>
+
+</div>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=kshxyz&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
+<!-- GITHUB ANALYTICS -->
 
-</div>
-
----
-
-### Contribution Activity
+## 03. GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kshxyz&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kshxyz&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kshxyz&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most Used Languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=kshxyz&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" alt="GitHub Contribution Streak"/>
 
 </div>
 
----
+<br/>
 
-### Connect
+<!-- CONTRIBUTION GRAPH -->
+
+## 04. Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kshxyz&bg_color=0D1117&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&area_color=6366F1&hide_border=true" alt="GitHub Contribution Activity"/>
+
+</div>
+
+<br/>
+
+<!-- CURRENT INTERESTS -->
+
+## 05. What I'm Exploring
+
+```text
+[+] Building modern web applications
+[+] Exploring AI-powered development
+[+] Experimenting with automation
+[+] Learning new technologies
+[+] Creating useful open-source projects
+```
+
+<br/>
+
+<!-- CONNECT -->
+
+## 06. Find Me Online
 
 <div align="center">
 
 <a href="https://github.com/kshxyz">
-<img src="https://img.shields.io/badge/GitHub-kshxyz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  <img src="https://img.shields.io/badge/GitHub-kshxyz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
 
----
+<br/>
+
+<!-- CLOSING -->
 
 <div align="center">
 
-**Keep building. Keep learning. Keep evolving.**
+### "Stay curious. Keep creating."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:243b83,100:09090f&height=110&section=footer" width="100%" alt="Footer"/>
+<sub>Made with curiosity, creativity, and a little bit of code.</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:1E3A8A,100:0D1117&height=110&section=footer" alt="Footer Wave"/>
 
 </div>
