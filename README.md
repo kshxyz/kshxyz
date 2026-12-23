@@ -11,8 +11,6 @@
 <img src="https://img.shields.io/badge/GitHub-kshxyz-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<img src="https://img.shields.io/github/followers/kshxyz?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=EC4899" alt="GitHub Followers"/>
-
 <br/><br/>
 
 **Developer** • **AI Explorer** • **Creative Thinker**
